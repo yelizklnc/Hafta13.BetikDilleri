@@ -1,4 +1,4 @@
-y=prompt('isim giriniz:gulsenem?hurlika?');
+y=prompt('isim giriniz:gulsenem?hurlika?');                        // yeliz kılınç
 if(y=='gulsenem'){
    for(let i=0; i<y.length;i++){
       alert(y[i]);}}
